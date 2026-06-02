@@ -1,0 +1,49 @@
+{
+  "stores": {
+    "STORE_BLR_002": {
+      "name": "Apex Retail - Bangalore Indiranagar",
+      "city": "Bangalore",
+      "open_hours": {
+        "start": "10:00",
+        "end": "22:00"
+      },
+      "zones": {
+        "SKINCARE": {
+          "polygon": [[50, 100], [200, 100], [200, 300], [50, 300]],
+          "camera_coverage": ["CAM_FLOOR_01"],
+          "sku_groups": ["MOISTURISER", "SERUM"]
+        },
+        "HAIRCARE": {
+          "polygon": [[250, 100], [450, 100], [450, 300], [250, 300]],
+          "camera_coverage": ["CAM_FLOOR_01"],
+          "sku_groups": ["SHAMPOO", "OIL"]
+        },
+        "BILLING": {
+          "polygon": [[100, 350], [400, 350], [400, 500], [100, 500]],
+          "camera_coverage": ["CAM_BILLING_01"],
+          "sku_groups": []
+        }
+      }
+    },
+    "STORE_MUM_001": {
+      "name": "Apex Retail - Mumbai Bandra",
+      "city": "Mumbai",
+      "open_hours": {
+        "start": "10:00",
+        "end": "22:00"
+      },
+      "zones": {
+        "SKINCARE": {
+          "polygon": [[50, 100], [200, 100], [200, 300], [50, 300]],
+          "camera_coverage": ["CAM_FLOOR_01"],
+          "sku_groups": ["MOISTURISER"]
+        },
+        "BILLING": {
+          "polygon": [[100, 350], [400, 350], [400, 500], [100, 500]],
+          "camera_coverage": ["CAM_BILLING_01"],
+          "sku_groups": []
+        }
+      }
+    }
+  }
+}
